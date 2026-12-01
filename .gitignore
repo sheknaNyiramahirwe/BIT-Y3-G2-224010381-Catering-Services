@@ -1,0 +1,4 @@
+.env
+.vscode/
+Thumbs.db
+*.log
